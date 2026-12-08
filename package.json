@@ -1,0 +1,13 @@
+{
+  "name": "repl-nix-studentmanagementsystem",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Student management system front page (static site)",
+  "packageManager": "npm@11.19.1",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "fs-extra": "^11.2.0"
+  }
+}
